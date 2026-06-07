@@ -1,0 +1,34 @@
+plugins {
+    id 'java'
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
+
+repositories {
+    maven { url 'https://jitpack.io' }
+}
+
+configurations.all {
+    resolutionStrategy.eachDependency { details ->
+        if (details.requested.group == 'com.github.Anuken.Arc') {
+            details.useVersion 'v158.1'
+        }
+    }
+}
+
+dependencies {
+    compileOnly 'com.github.Anuken.Arc:arc-core:v158.1'
+    compileOnly 'com.github.Anuken.Mindustry:core:v158.1'
+    implementation 'com.google.code.gson:gson:2.11.0'
+}
+
+jar {
+    archiveBaseName = 'mindustry-mcp-mod'
+
+    from(configurations.runtimeClasspath.filter { it.name.contains('gson') }.collect { zipTree(it) })
+
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+}

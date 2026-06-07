@@ -1,0 +1,10 @@
+{
+  "name": "MCP Bridge",
+  "displayName": "MCP Bridge",
+  "author": "mindustry-mcp",
+  "description": "Companion mod for Mindustry MCP Server. Opens a TCP bridge allowing AI models to interact with in-game processors and game state.",
+  "version": "0.1.0",
+  "minGameVersion": "158",
+  "java": true,
+  "main": "com.mindustrymcp.mod.MindustryMcpMod"
+}

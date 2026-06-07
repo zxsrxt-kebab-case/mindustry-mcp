@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "mindustry": {
+      "command": "java",
+      "args": [
+        "-jar",
+        "/path/to/mindustry-mcp-server-0.1.0.jar"
+      ]
+    }
+  }
+}

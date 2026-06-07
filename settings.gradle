@@ -1,0 +1,3 @@
+rootProject.name = 'mindustry-mcp'
+
+include 'shared', 'mcp-server', 'mindustry-mod'

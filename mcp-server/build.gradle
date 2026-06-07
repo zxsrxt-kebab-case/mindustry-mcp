@@ -1,0 +1,26 @@
+plugins {
+    id 'org.jetbrains.kotlin.jvm'
+    id 'org.jetbrains.kotlin.plugin.serialization'
+    id 'com.gradleup.shadow' version '8.3.5'
+    id 'application'
+}
+
+application {
+    mainClass = 'com.mindustrymcp.server.MainKt'
+}
+
+dependencies {
+    implementation project(':shared')
+    implementation 'org.jetbrains.kotlinx:kotlinx-serialization-json:1.7.3'
+    implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-core:1.9.0'
+    implementation 'io.modelcontextprotocol:kotlin-sdk:0.4.0'
+    implementation 'io.ktor:ktor-server-content-negotiation:3.0.3'
+    implementation 'io.ktor:ktor-serialization-kotlinx-json:3.0.3'
+    implementation 'org.slf4j:slf4j-nop:2.0.16'
+}
+
+shadowJar {
+    archiveBaseName = 'mindustry-mcp-server'
+    archiveClassifier = ''
+    mergeServiceFiles()
+}

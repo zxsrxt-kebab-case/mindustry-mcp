@@ -1,0 +1,17 @@
+.gradle/
+build/
+.jdk/
+.idea/
+.kotlin/
+.claude/
+*.iml
+out/
+META-INF/
+
+# Temp files
+server-stderr.txt
+server-stdin.txt
+server-stdout.txt
+mega-factory.txt
+scheme.txt
+image_*.png
