@@ -13,6 +13,7 @@ import mindustry.world.blocks.logic.LogicDisplay;
 import mindustry.world.blocks.logic.MemoryBlock;
 import mindustry.world.blocks.logic.MessageBlock;
 import mindustry.world.blocks.logic.SwitchBlock;
+import com.mindustrymcp.mod.MindustryMcpMod;
 
 public class ProcessorHandler {
 
@@ -54,6 +55,7 @@ public class ProcessorHandler {
                     entry.addProperty("type", tile.build.block.name);
                     entry.addProperty("x", tile.x);
                     entry.addProperty("y", tile.y);
+                    entry.addProperty("mine", MindustryMcpMod.isPlacedByPlayer(tile.x, tile.y));
                     result.add(entry);
                 }
             }
